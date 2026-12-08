@@ -38,6 +38,7 @@ struct AppState
     Opponent last_opponent = OPP_NONE;
     int8_t last_result = -2;   // -2 none, 0 player won, 1 player lost, -1 draw
     uint8_t binder_mode = 0;   // 0 all cards, 1 your deck
+    uint32_t seed = 1;         // mixed with frame counts for shuffles
 };
 
 extern AppState app;

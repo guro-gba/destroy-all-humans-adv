@@ -20,7 +20,7 @@ namespace
             d.say(HATTORI, P_HATTORI, E_NEUTRAL, "Twenty-two now? Time flies. These days it's all cards. Urza's Saga came out this week and I can't keep it on the shelves.");
             d.say(HATTORI, P_HATTORI, E_NEUTRAL, "Still have a deck? ...A shoebox of commons doesn't count.");
             d.say(HATTORI, P_HATTORI, E_HAPPY, "Here. A green-white deck I built for newcomers. Elves, bears, a couple of knights. Honest cards. Take it.");
-            d.narrate("You received the SUMMER STARTER deck! (60 cards)");
+            d.narrate("You received the HOMETOWN STARTER deck! (60 cards)");
             set_flag(FLAG_MET_HATTORI);
             d.say(HATTORI, P_HATTORI, E_NEUTRAL, "Press START any time to look through your deck or the card binder. The binder has every card printed up to Urza's Saga.");
             d.say(HATTORI, P_HATTORI, E_HAPPY, "Now go find someone to play. The redhead by the tables has been pestering everyone all morning.");

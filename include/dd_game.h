@@ -304,8 +304,10 @@ private:
     void declare_attackers();
     void declare_blockers();
     void combat_damage(bool first_strike);
-    bool can_block(int blocker, int attacker) const;
     bool has_first_strike_combat() const;
+public:
+    bool can_block(int blocker, int attacker) const;
+private:
 
     // decisions
     int ask(Decision& d, int* out);

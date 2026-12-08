@@ -19,7 +19,7 @@ namespace
     constexpr int BOX_Y = 14;
     constexpr int BOX_H = 6;
     constexpr int LINES = 4;
-    constexpr int WIDTH = 28;
+    constexpr int WIDTH = 27;
 
     const bn::sprite_item& portrait_item(Portrait p)
     {
@@ -57,8 +57,12 @@ void Dialogue::show_portrait(Portrait p, Expr e, bool right)
     {
         top_ = item.create_sprite(x, -80 + 32 + 8, e);
         bottom_ = item.create_sprite(x, -80 + 96 + 8, 3);
-        top_->set_bg_priority(1);
-        bottom_->set_bg_priority(1);
+        // below the window layer (priority 1) so the box covers the portrait's lower half,
+        // in front of every overworld sprite
+        top_->set_bg_priority(2);
+        bottom_->set_bg_priority(2);
+        top_->set_z_order(-32000);
+        bottom_->set_z_order(-32000);
         shown_ = p;
     }
     else
@@ -84,7 +88,7 @@ void Dialogue::draw_box(const char* name)
     text_.commit();
 }
 
-void Dialogue::type_page(char lines[][29], int first, int count)
+void Dialogue::type_page(char lines[][28], int first, int count)
 {
     for(int l = 0; l < LINES; ++l) text_.fill(1, BOX_Y + 1 + l, 28, 1, 0, 0);
     text_.commit();
@@ -126,7 +130,7 @@ void Dialogue::say(const char* name, Portrait portrait, Expr expr, const char* t
 {
     show_portrait(portrait, expr, right);
     draw_box(name);
-    char lines[24][29];
+    char lines[24][WIDTH + 1];
     int n = wrap_text(text, WIDTH, &lines[0][0], 24);
     for(int first = 0; first < n; first += LINES)
     {

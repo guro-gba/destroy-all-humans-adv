@@ -9,7 +9,7 @@ namespace dd
 
 enum DeckId
 {
-    DECK_PLAYER_STARTER,   // green-white creatures ("Summer Starter")
+    DECK_PLAYER_STARTER,   // green-white creatures ("Hometown Starter")
     DECK_RIVAL_1,          // Tetsu: red goblins and burn
     DECK_COUNT
 };

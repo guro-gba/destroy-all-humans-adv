@@ -347,6 +347,7 @@ namespace
                 app.next = SceneId::BATTLE;
                 break;
             }
+            app.seed = app.seed * 1664525u + 1013904223u + uint32_t(player_->tx);
             bool run = bn::keypad::b_held();
             if(bn::keypad::a_pressed())
             {

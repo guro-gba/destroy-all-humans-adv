@@ -35,7 +35,7 @@ private:
 
     void show_portrait(Portrait p, Expr e, bool right);
     void draw_box(const char* name);
-    void type_page(char lines[][29], int first, int count);
+    void type_page(char lines[][28], int first, int count);
     void wait_advance();
 };
 

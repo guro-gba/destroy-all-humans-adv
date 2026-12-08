@@ -18,6 +18,7 @@ int main()
         case dd::SceneId::OVERWORLD: dd::run_overworld(); break;
         case dd::SceneId::BATTLE: dd::run_battle(); break;
         case dd::SceneId::BINDER: dd::run_binder(); break;
+        default: dd::app.next = dd::SceneId::TITLE; break;
         }
     }
 }

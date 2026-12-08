@@ -31,6 +31,7 @@ void run_title()
         text->commit();
         bn::core::update();
         ++t;
+        app.seed = app.seed * 1664525u + 1013904223u;
         if(bn::keypad::start_pressed() || bn::keypad::a_pressed()) break;
     }
     text->fill(9, 15, 12, 1, 0, 0);

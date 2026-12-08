@@ -37,7 +37,7 @@ namespace
     };
 
     const Entry* lists[DECK_COUNT] = { starter, rival1 };
-    const char* names[DECK_COUNT] = { "Summer Starter", "Goblin Sligh" };
+    const char* names[DECK_COUNT] = { "Hometown Starter", "Goblin Sligh" };
 }
 
 int deck_list(DeckId id, int16_t* out, int max)
