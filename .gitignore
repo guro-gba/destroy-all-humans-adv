@@ -1,0 +1,8 @@
+build/
+*.gba
+*.elf
+*.sav
+*.map
+/test/bin/
+/test/out/
+__pycache__/
