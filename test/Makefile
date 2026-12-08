@@ -11,3 +11,10 @@ bin/sim: host_sim.cpp $(SRC) $(wildcard $(ROOT)/include/*.h)
 	$(CXX) $(CXXFLAGS) -fsanitize=address,undefined -fno-sanitize-recover=undefined host_sim.cpp $(SRC) -o $@
 
 .PHONY: sim
+
+runner: bin/mgba_run
+bin/mgba_run: mgba_run.c
+	@mkdir -p bin
+	$(CC) -O2 -o $@ mgba_run.c -lmgba
+
+.PHONY: runner

@@ -35,7 +35,7 @@ TARGET      	:=  duel_days_98
 BUILD       	:=  build
 LIBBUTANO   	:=  butano/butano
 PYTHON      	:=  python3
-SOURCES     	:=  src
+SOURCES     	:=  src src/engine src/game
 INCLUDES    	:=  include
 DATA        	:=
 GRAPHICS    	:=  graphics
@@ -46,7 +46,7 @@ DMGAUDIO    	:=  dmg_audio
 DMGAUDIOBACKEND	:=  default
 ROMTITLE    	:=  DUEL DAYS 98
 ROMCODE     	:=  DD98
-USERFLAGS   	:=  -DBN_CFG_LOG_ENABLED=true
+USERFLAGS   :=  -DBN_CFG_LOG_ENABLED=true -fno-tree-loop-distribute-patterns
 USERCXXFLAGS	:=  
 USERASFLAGS 	:=  
 USERLDFLAGS 	:=  
